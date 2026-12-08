@@ -18,16 +18,8 @@
 
 ## Screenshots
 
-### jsonlint result (fixed.json and books.json)
-![jsonlint fixed](screenshots/jsonlint-fixed.png)
-![jsonlint books](screenshots/jsonlint-books.png)
-
 ### catalog.php working
-![catalog working](screenshots/catalog-working.png)
-
-
-### catalog.php working message (after deleting a comma)
-![catalog error](screenshots/catalog-error.png)
+![catalog working](catalog.php.png)
 
 ### Postman: Part 4 (4 requests, with status code and Content-Type)
 1. `books-api.php`
@@ -35,17 +27,17 @@
 3. `books-api.php?available=true`
 4. `books-api.php?genre=Classic&available=true`
 
-![postman 1](screenshots/postman-1-all.png)
-![postman 2](screenshots/postman-2-poetry.png)
-![postman 3](screenshots/postman-3-available.png)
-![postman 4](screenshots/postman-4-classic-available.png)
-
-### Postman: books-db.php working
-![db working](screenshots/postman-5-db.png)
+![postman 1](books-api.png)
+![postman 2](peotry.png)
+![postman 3](available.png)
 
 ### Postman: books-db.php 500 response (MySQL stopped)
-![db 500](screenshots/postman-6-500.png)
+![db 500](500.png)
 
+### Other screenshots (jsonlint, catalog error, Postman 4, books-db working)
+![screenshot 1](Screenshot%202026-12-08%20105245.png)
+![screenshot 2](Screenshot%202026-12-08%20105334.png)
+![screenshot 3](Screenshot%202026-12-08%20110315.png)
 ## Reflection Questions
 
 1. **Why does `books-api.php` send a `Content-Type: application/json` header, but `catalog.php` does not?**
