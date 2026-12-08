@@ -1,0 +1,13 @@
+{
+  "library": "SLCB Library",
+  "books": [
+    {"isbn": "978-971-0000-03", "title": "Florante at Laura", "author": "Francisco Balagtas", "year": 1838, "copies": 4, "available": true, "subtitle": null, "genres": ["Poetry", "Classic"], "shelf": {"floor": 2, "section": "Filipiniana"}},
+    {"isbn": "978-971-0000-01", "title": "Noli Me Tangere", "author": "Jose Rizal", "year": 1887, "copies": 3, "available": true, "subtitle": null, "genres": ["Novel", "Classic"], "shelf": {"floor": 2, "section": "Filipiniana"}},
+    {"isbn": "978-971-0000-02", "title": "El Filibusterismo", "author": "Jose Rizal", "year": 1891, "copies": 2, "available": false, "subtitle": "Sequel to Noli Me Tangere", "genres": ["Novel", "Classic"], "shelf": {"floor": 2, "section": "Filipiniana"}},
+    {"isbn": "978-971-0000-04", "title": "Mga Ibong Mandaragit", "author": "Amado V. Hernandez", "year": 1969, "copies": 2, "available": true, "subtitle": null, "genres": ["Novel"], "shelf": {"floor": 2, "section": "Filipiniana"}},
+    {"isbn": "978-971-0000-05", "title": "Introduction to PHP", "author": "Maria Santos", "year": 2020, "copies": 5, "available": true, "subtitle": "A Beginner's Guide", "genres": ["Technology", "Reference"], "shelf": {"floor": 1, "section": "Computing"}},
+    {"isbn": "978-971-0000-06", "title": "Database Basics", "author": "Juan Dela Cruz", "year": 2018, "copies": 3, "available": false, "subtitle": null, "genres": ["Technology", "Reference"], "shelf": {"floor": 1, "section": "Computing"}},
+    {"isbn": "978-971-0000-07", "title": "Tula ng Bayan", "author": "Ana Reyes", "year": 2005, "copies": 1, "available": true, "subtitle": "Selected Poems", "genres": ["Poetry"], "shelf": {"floor": 2, "section": "Literature"}},
+    {"isbn": "978-971-0000-08", "title": "History of the Philippines", "author": "Teodoro Agoncillo", "year": 1990, "copies": 6, "available": true, "subtitle": null, "genres": ["History", "Reference"], "shelf": {"floor": 3, "section": "History"}}
+  ]
+}
